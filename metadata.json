@@ -1,0 +1,6 @@
+{
+  "name": "The Velvet Corridor",
+  "description": "An interactive dark-mode psychological mystery and tarot archetype reading shaped by your instincts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
